@@ -7,6 +7,7 @@ A motion-controlled external controller for **First Cut** (https://drasnus.itch.
 What if you could control a samurai using your own movements?  
 This project combines webcam‑based pose tracking with Python processing to translate physical movements into keyboard inputs for **First Cut**.
 
+https://github.com/user-attachments/assets/b8913a14-5ac6-4859-b4d4-0fe0108e67fe
 
 
 
